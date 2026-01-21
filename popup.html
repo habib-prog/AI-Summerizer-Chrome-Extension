@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      body {
+        width: 700px;
+        padding: 6px;
+        margin: 0;
+        font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        background-color: #f9fafb;
+        color: #1f2937;
+      }
+
+      h2 {
+        font-size: 20px;
+
+        color: #4f46e5;
+        text-align: center;
+        font-weight: 700;
+      }
+
+      .container {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      select {
+        padding: 10px;
+        border-radius: 8px;
+        border: 1px solid #d1d5db;
+        background-color: white;
+        font-size: 14px;
+        color: #374151;
+        outline: none;
+        cursor: pointer;
+        transition: border-color 0.2s;
+      }
+
+      select:focus {
+        border-color: #4f46e5;
+        box-shadow: 0 0 0 3px rgba(199, 210, 254, 0.5);
+        outline: none;
+      }
+
+      .btn-group {
+        display: flex;
+        gap: 8px;
+      }
+
+      button {
+        flex: 1;
+        padding: 10px;
+        border: none;
+        border-radius: 8px;
+        font-weight: 600;
+        font-size: 14px;
+        cursor: pointer;
+        transition: all 0.2s ease;
+      }
+
+      #summerize {
+        background-color: #4f46e5;
+        color: white;
+      }
+
+      #summerize:hover {
+        background-color: #4338ca;
+        transform: translateY(-1px);
+      }
+
+      #copy-btn {
+        background-color: #f3f4f6;
+        color: #374151;
+        border: 1px solid #e5e7eb;
+      }
+
+      #copy-btn:hover {
+        background-color: #e5e7eb;
+      }
+
+      .output-box {
+        margin-top: 4px;
+        padding: 12px;
+        background-color: white;
+        border: 1px solid #e5e7eb;
+        border-radius: 8px;
+        min-height: 100px;
+        font-size: 13.5px;
+        line-height: 1.6;
+        max-height: 250px;
+        overflow-y: auto;
+
+        white-space: pre-wrap;
+        word-wrap: break-word;
+        text-align: left;
+        color: #4b5563;
+        font-family: inherit;
+      }
+
+      img {
+        position: fixed;
+        left: 48%;
+        top: 4%;
+        width: 65px;
+      }
+    </style>
+  </head>
+  <body>
+    <span class="bn"><img class="image" src="/logo.png" alt="" /></span>
+    <h2>✨ AI Summarizer</h2>
+
+    <div class="container">
+      <select id="summary-type">
+        <option value="brief">Brief Summary</option>
+        <option value="detailed">Detailed Analysis</option>
+        <option value="bullets">Key Bullet Points</option>
+      </select>
+
+      <div class="btn-group">
+        <button id="summerize">Summarize</button>
+        <button id="copy-btn">Copy</button>
+      </div>
+
+      <div class="output-box" id="result">
+        Select a type and click summarize - Chrome Extension Developed by
+        BytNext
+      </div>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
